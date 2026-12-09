@@ -1,40 +1,38 @@
-# Hola, soy Texon999 👋
+# Texon999
 
-**Estudiante de ADSO (Análisis y Desarrollo de Software)**. Empecé a programar en 2024 y desde entonces construyo proyectos académicos y personales para aprender desarrollo web, backend e inteligencia artificial local.
+I am an ADSO software development student in Colombia. I started programming in 2024 and use personal and academic projects to build practical experience across desktop software, backend services, and local AI tools.
 
-## Proyectos destacados
+## Selected projects
 
-### 🤖 BMO — asistente local
-Robot conversacional en Python que combina voz, Ollama, Piper TTS y visión opcional con OpenCV/ONNX. Es un proyecto para ejecutar y experimentar localmente; requiere instalar modelos y configurar dispositivos.
+### BMO
+A Python-based local conversational assistant using Ollama, speech recognition, Piper TTS, and optional OpenCV/ONNX vision. It runs with locally installed models; factual web search is an optional online feature.
 
-[Ver BMO en GitHub](https://github.com/Texon999/BMO)
+[Source repository](https://github.com/Texon999/BMO)
 
-### 🏨 Costa Azul — reservas de hotel
-Aplicación académica para consultar sedes, registrarse y gestionar reservas, con cliente React y API Node.js/Express + MySQL.
+### Orderbreka POS Desktop
+A restaurant point-of-sale application built with Electron, TypeScript, and Firebase. It covers orders, kitchen workflows, cashier operations, cash reconciliation, and deliveries. Wompi is currently sandbox-only. The source repository remains private while I review its credential and history exposure before any public release.
 
-[Demo web](https://costa-azul-nine.vercel.app/) · [Repositorio](https://github.com/Texon999/costa-azul)
+### Costa Azul backend
+A hotel reservation API built with Node.js, Express, and MySQL, with JWT-based authentication and request validation.
 
-### 🎬 Cine Leonelda — demo web
-Experiencia para explorar una cartelera y probar la retención temporal de butacas. **Es una demo:** no procesa pagos reales ni emite entradas. El código fuente se mantiene en un repositorio privado.
+[Source repository](https://github.com/Texon999/backend-costa-azul)
 
-[Ver demo de Cine Leonelda](https://cinema-platform-7k5.pages.dev/)
+### Cine Leonelda
+A web demo for browsing a cinema catalog and trying temporary seat holds. It does not process real payments or issue tickets. The application source remains private.
 
-### 🧾 Orderbreka POS Desktop — caja y pedidos para restaurantes
-POS de escritorio desarrollado con Electron, TypeScript y Firebase. Reúne gestión de pedidos, cocina, caja, arqueo y domicilios. Los pagos con Wompi se presentan en modo sandbox; no es una plataforma para cobros reales. El código fuente se mantiene en un repositorio privado.
+[Open the demo](https://cinema-platform-7k5.pages.dev/)
 
-## Tecnologías que he usado
+## Collaboration
 
-- **Lenguajes:** JavaScript, TypeScript, Python, Java y C#.
-- **Web:** React, Vite, Tailwind CSS, Node.js, Express y Fastify.
-- **Datos y servicios:** MySQL, PostgreSQL, MongoDB y Firebase.
-- **IA local y multimedia:** Ollama, faster-whisper, Piper TTS, OpenCV y ONNX Runtime.
+[Radar](https://app.radar.agnostico.ai/login) — collaborative project. Sign-in may be required to access the application.
 
-Esta lista describe tecnologías presentes en mis proyectos de aprendizaje; no representa el mismo nivel de experiencia en cada una.
+## Technologies
 
-## Sobre el código y su autoría
+- Languages: TypeScript, JavaScript, and Python.
+- Application development: React, Node.js, Express, Electron, and Firebase.
+- Data: MySQL and PostgreSQL.
+- Local AI and media: Ollama, faster-whisper, Piper TTS, OpenCV, and ONNX Runtime.
 
-El código original que he creado está protegido por derechos de autor. Este perfil no concede una licencia abierta para copiar, modificar o redistribuirlo sin permiso. Las dependencias, modelos, marcas e imágenes de terceros conservan sus propias licencias y titulares.
+## Authorship
 
----
-
-📍 Colombia · ADSO · Programando desde 2024
+The original code I create is protected by copyright. This profile does not grant an open-source license to reuse or redistribute it. Third-party libraries, models, brands, and media remain subject to their respective licenses.
