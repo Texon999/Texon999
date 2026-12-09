@@ -34,10 +34,19 @@ A hotel reservation API focused on backend services, authentication, validation,
 
 [Radar](https://app.radar.agnostico.ai/login) — a collaborative project. Sign-in may be required to access the application.
 
-## Technologies
+## Technologies & Tools
 
-TypeScript, JavaScript, Python, React, Electron, Node.js, Express, Fastify, Firebase, PostgreSQL, MySQL, Ollama, OpenCV, and ONNX Runtime.
+**Languages**  
+`TypeScript` `JavaScript` `Python`
 
+**Frontend & Desktop**  
+`React 18.3` `Electron 31` `Vite 5.1–5.4` `Tailwind CSS 3.4`
+
+**Backend & Data**  
+`Node.js` `Express 5.2` `Fastify 5.12` `Firebase 10.12` `PostgreSQL` `MySQL2 3.19`
+
+**AI, Voice & Vision**  
+`Ollama` `faster-whisper 1.0+` `Piper TTS 1.2+` `OpenCV 4.8+` `ONNX Runtime 1.17+` `NumPy 1.24+`
 ## Authorship
 
 The original code I create is protected by copyright. This profile does not grant an open-source license to reuse or redistribute it. Third-party libraries, models, brands, and media remain subject to their respective licenses.
