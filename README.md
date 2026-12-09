@@ -27,7 +27,7 @@ I work with tools such as OpenCode and GitHub Copilot, using skills and AI-assis
 
 ### Featured Projects
 
-- **[Cine Leonelda](https://cinema-platform-7k5.pages.dev/)** · [Live demo](https://cinema-platform-7k5.pages.dev/)  
+- **Cine Leonelda** · [Live demo](https://cinema-platform-7k5.pages.dev/)  
   Academic cinema platform for browsing films, selecting a screening, and trying temporary seat holds. This is a demo; it does not process payments or issue tickets.  
   `React 18.3` · `TypeScript 5.6` · `Vite 5.4` · `Tailwind CSS 3.4` · `Fastify 5.12` · `PostgreSQL`
 
@@ -43,6 +43,9 @@ I work with tools such as OpenCode and GitHub Copilot, using skills and AI-assis
   Hotel reservation API focused on backend services, authentication, input validation, and MySQL persistence.  
   `Node.js` · `Express 5.2` · `MySQL2 3.19` · `Zod 4.3` · `JWT 9.0`
 
+- **[Security Project](https://github.com/Texon999/trabajo-de-seguridad)**
+  Academic store API focused on authentication, authorization, and secure backend development. Includes JWT-based access control, MongoDB persistence, and automated tests.
+  `Java 17` · `Spring Boot 3.5.16` · `Spring Security 3.5.x` · `MongoDB` · `JJWT 0.12.6`
 ### Collaborative Work
 
 - **[Radar](https://app.radar.agnostico.ai/login)** · Collaborative project. Sign-in may be required to access the application.
