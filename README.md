@@ -2,6 +2,11 @@
 
 I am an ADSO (Software Analysis and Development) student from Colombia. I started programming in 2024 and use academic and personal projects to build practical experience with desktop applications, web platforms, backend services, and local AI.
 
+## Development Approach
+
+I work with tools such as OpenCode and GitHub Copilot, using skills and AI-assisted workflows to support coding, code exploration, and documentation.
+
+
 ## Technologies & Tools
 
 **Languages**  
