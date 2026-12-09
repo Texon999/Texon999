@@ -1,6 +1,6 @@
 # Texon999
 
-I am an ADSO software development student in Colombia. I started programming in 2024 and use personal and academic projects to build practical experience across desktop software, backend services, and local AI tools.
+I am an ADSO student (Software Analysis and Development). I started programming in 2024 and use personal and academic projects to build practical experience with desktop software, backend services, and local AI tools.
 
 ## Selected projects
 
@@ -10,7 +10,7 @@ A Python-based local conversational assistant using Ollama, speech recognition, 
 [Source repository](https://github.com/Texon999/BMO)
 
 ### Orderbreka POS Desktop
-A restaurant point-of-sale application built with Electron, TypeScript, and Firebase. It covers orders, kitchen workflows, cashier operations, cash reconciliation, and deliveries. Wompi is currently sandbox-only. The source repository remains private while I review its credential and history exposure before any public release.
+A restaurant point-of-sale application built with Electron, TypeScript, and Firebase. It covers orders, kitchen workflows, cashier operations, cash reconciliation, and deliveries. Wompi is currently sandbox-only. The source repository is currently private.
 
 ### Costa Azul backend
 A hotel reservation API built with Node.js, Express, and MySQL, with JWT-based authentication and request validation.
