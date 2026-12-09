@@ -19,6 +19,8 @@ Experiencia para explorar una cartelera y probar la retención temporal de butac
 
 [Ver demo de Cine Leonelda](https://cinema-platform-7k5.pages.dev/)
 
+### 🧾 Orderbreka POS Desktop — caja y pedidos para restaurantes
+POS de escritorio desarrollado con Electron, TypeScript y Firebase. Reúne gestión de pedidos, cocina, caja, arqueo y domicilios. Los pagos con Wompi se presentan en modo sandbox; no es una plataforma para cobros reales. El código fuente se mantiene en un repositorio privado.
 ## Tecnologías que he usado
 
 - **Lenguajes:** JavaScript, TypeScript, Python, Java y C#.
