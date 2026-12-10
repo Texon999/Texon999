@@ -1,6 +1,6 @@
 # Texon999
 
-I am an ADSO (Software Analysis and Development) student from Colombia. I started programming in 2024 and use academic and personal projects to build practical experience with desktop applications, web platforms, backend services, and local AI.
+I am an ADSO (Software Analysis and Development) student from Colombia. I started programming in 2025 and use academic and personal projects to build practical experience with desktop applications, web platforms, backend services, and local AI.
 
 ## Development Approach
 
