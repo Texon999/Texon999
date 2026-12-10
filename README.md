@@ -27,13 +27,13 @@ I work with tools such as OpenCode and GitHub Copilot, using skills and AI-assis
 
 ### Featured Projects
 
+- **Typefi** · [Live demo](https://typefi.vercel.app/) · [Source code](https://github.com/Texon999/typefi)<br>
+  Spanish typing practice with short reflections and a Three.js pixel-art sky that reacts as you type.<br>
+  `Next.js 16` · `React 19` · `TypeScript` · `Three.js` · `React Three Fiber`
+
 - **Cine Leonelda** · [Live demo](https://cinema-platform-7k5.pages.dev/)  
   Academic cinema platform for browsing films, selecting a screening, and trying temporary seat holds. This is a demo; it does not process payments or issue tickets.  
   `React 18.3` · `TypeScript 5.6` · `Vite 5.4` · `Tailwind CSS 3.4` · `Fastify 5.12` · `PostgreSQL`
-
-- **Orderbreka POS Desktop**  
-  Restaurant point-of-sale application covering orders, kitchen workflows, cashier operations, cash reconciliation, deliveries, and payment flows. The source repository is private.  
-  `Electron 31` · `TypeScript 5.3` · `Vite 5.1` · `Firebase 10.12` · `Wompi Sandbox`
 
 - **[BMO](https://github.com/Texon999/BMO)**  
   Local voice assistant combining speech recognition, Ollama chat, Piper speech synthesis, and optional camera-based vision. Optional factual search uses the internet.  
@@ -47,6 +47,8 @@ I work with tools such as OpenCode and GitHub Copilot, using skills and AI-assis
   Academic store API focused on authentication, authorization, and secure backend development. Includes JWT-based access control, MongoDB persistence, and automated tests.
   `Java 17` · `Spring Boot 3.5.16` · `Spring Security 3.5.x` · `MongoDB` · `JJWT 0.12.6`
 ### Collaborative Work
+
+- **Orderbreka Desktop** · [Landing page](https://orderbreka-landing-page.vercel.app/) · **Group project** — Restaurant point-of-sale desktop application developed collaboratively.
 
 - **[Radar](https://app.radar.agnostico.ai/login)** · Collaborative project. Sign-in may be required to access the application.
 
