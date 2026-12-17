@@ -21,6 +21,16 @@ I work with tools such as OpenCode and GitHub Copilot, using skills and AI-assis
 **AI, Voice & Vision**  
 `Ollama` `faster-whisper 1.0+` `Piper TTS 1.2+` `OpenCV 4.8+` `ONNX Runtime 1.17+` `NumPy 1.24+`
 
+## Software Engineering Foundations
+
+I am building and applying my knowledge of software design and development practices, including:
+
+- **Architecture:** Hexagonal Architecture, modular design, and separation of responsibilities.
+- **Code quality:** Clean Code principles, readable naming, maintainability, and validation and error-handling practices.
+- **Product work:** Product Owner (PO) fundamentals, requirements analysis, user needs, and feature prioritization.
+- **Data management:** relational and non-relational databases, data modeling, and SQL fundamentals.
+- **Relational modeling:** the first three normal forms (1NF, 2NF, and 3NF) and how normalization helps reduce redundant data.
+
 ---
 
 ## Projects & Collaborations
@@ -46,11 +56,14 @@ I work with tools such as OpenCode and GitHub Copilot, using skills and AI-assis
 - **[Security Project](https://github.com/Texon999/trabajo-de-seguridad)**
   Academic store API focused on authentication, authorization, and secure backend development. Includes JWT-based access control, MongoDB persistence, and automated tests.
   `Java 17` · `Spring Boot 3.5.16` · `Spring Security 3.5.x` · `MongoDB` · `JJWT 0.12.6`
+- **[Cocodisk Disco Bar](https://cocodisk-design.pages.dev/)** · [Source code](https://github.com/Texon999/cocodisk-design)<br>
+  Authorized website prototype for Cocodisk Disco Bar, developed with the venue owners' permission to create a website for their business. This prototype documents the visual direction and work completed so far; the full proposal is still to be presented to the owners, and this is not a finished or approved final product. It includes venue information, local photography, interactive page elements, and a realistic 3D architectural tour.<br>
+  `React 19.1` · `TypeScript 5.8` · `Vite 6.3` · `Tailwind CSS 4.1` · `GSAP` · `Three.js 0.170.0`
 ### Collaborative Work
 
-- **Orderbreka Desktop** · [Landing page](https://orderbreka-landing-page.vercel.app/) · **Group project** — Restaurant point-of-sale desktop application developed collaboratively.
+- **Orderbreka Desktop** · [Landing page](https://orderbreka-landing-page.vercel.app/) · **Group project** — Restaurant point-of-sale desktop system. Its Customer Display presents a QR code for the customer to scan and pay through Wompi. The transaction stays pending, and the POS cannot continue as paid until Wompi confirms that the payment was received. This confirmation step prevents the sale from being completed based only on the customer's scan or an unverified response.
 
-- **[Radar](https://app.radar.agnostico.ai/login)** · Collaborative project. Sign-in may be required to access the application.
+- **[Radar](https://app.radar.agnostico.ai/login)** · **Group project** — Business battery diagnostic automation. The system collects submitted diagnostic data, tabulates the responses automatically, and calculates statistics to help companies review results without manually consolidating each submission. Sign-in may be required to access the application.
 
 ---
 
