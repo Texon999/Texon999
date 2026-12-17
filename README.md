@@ -41,7 +41,7 @@ I am building and applying my knowledge of software design and development pract
   Spanish typing practice with short reflections and a Three.js pixel-art sky that reacts as you type.<br>
   `Next.js 16` · `React 19` · `TypeScript` · `Three.js` · `React Three Fiber`
 
-- **Cine Leonelda** · [Live demo](https://cinema-platform-7k5.pages.dev/)  
+- **Cine Leonelda** · [Live demo](https://cinema-platform-7k5.pages.dev/inicio)  
   Academic cinema platform for browsing films, selecting a screening, and trying temporary seat holds. This is a demo; it does not process payments or issue tickets.  
   `React 18.3` · `TypeScript 5.6` · `Vite 5.4` · `Tailwind CSS 3.4` · `Fastify 5.12` · `PostgreSQL`
 
