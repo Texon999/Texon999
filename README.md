@@ -1,73 +1,92 @@
-# Texon999
+# Texon999 (Juan David Zambrano Becerra)
 
-I am an ADSO (Software Analysis and Development) student from Colombia. I started programming in 2025 and use academic and personal projects to build practical experience with desktop applications, web platforms, backend services, and local AI.
+Soy estudiante de ADSO (Análisis y Desarrollo de Software) en Colombia. Empecé a programar en 2025 y uso proyectos académicos y personales para ganar experiencia práctica con aplicaciones de escritorio, plataformas web, servicios backend e IA local.
 
-## Development Approach
+**Disponible para realizar mi etapa práctica desde el 29 de enero de 2027.**  
+Contacto: juandavid_zb@hotmail.com
 
-I work with tools such as OpenCode and GitHub Copilot, using skills and AI-assisted workflows to support coding, code exploration, and documentation.
+## Enfoque de desarrollo
 
+Me apoyo en herramientas de IA como OpenCode y GitHub Copilot para programar, explorar código y documentar. Son un apoyo, no hacen todo el trabajo: la revisión y el criterio sobre el código que entrego son míos.
 
-## Technologies & Tools
+## Tecnologías y herramientas
 
-**Languages**  
-`TypeScript` `JavaScript` `Python` `Java`
+**Lenguajes**  
+`TypeScript` `Java` `Python`
 
-**Frontend & Desktop**  
-`React 18.3` `Electron 31` `Vite 5.1–5.4` `Tailwind CSS 3.4`
+**Frontend**  
+`React` `Next.js` `Tailwind CSS`
 
-**Backend & Data**  
-`Node.js` `Express 5.2` `Fastify 5.12` `Firebase 10.12` `PostgreSQL` `MySQL2 3.19`
+**Backend**  
+`Node.js` `Express` `Fastify` `Spring Boot` `JWT`
 
-**AI, Voice & Vision**  
-`Ollama` `faster-whisper 1.0+` `Piper TTS 1.2+` `OpenCV 4.8+` `ONNX Runtime 1.17+` `NumPy 1.24+`
+**Bases de datos**  
+`MySQL` `PostgreSQL` `MongoDB`
 
-## Software Engineering Foundations
+**IA local**  
+`Ollama` `faster-whisper` `Piper TTS`
 
-I am building and applying my knowledge of software design and development practices, including:
+## Fundamentos de ingeniería de software
 
-- **Architecture:** Hexagonal Architecture, modular design, and separation of responsibilities.
-- **Code quality:** Clean Code principles, readable naming, maintainability, and validation and error-handling practices.
-- **Programming paradigms:** object-oriented programming (OOP/POO) fundamentals, including classes, objects, encapsulation, inheritance, and polymorphism.
-- **Data management:** relational and non-relational databases, data modeling, and SQL fundamentals.
-- **Relational modeling:** the first three normal forms (1NF, 2NF, and 3NF) and how normalization helps reduce redundant data.
+Estoy construyendo y aplicando mis conocimientos sobre diseño y buenas prácticas de desarrollo de software, entre ellos:
+
+- **Arquitectura:** arquitectura hexagonal, diseño modular y separación de responsabilidades.
+- **Calidad de código:** principios de Clean Code, nombres legibles, mantenibilidad y prácticas de validación y manejo de errores.
+- **Paradigmas de programación:** fundamentos de programación orientada a objetos (POO): clases, objetos, encapsulamiento, herencia y polimorfismo.
+- **Manejo de datos:** bases de datos relacionales y no relacionales, modelado de datos y fundamentos de SQL.
+- **Modelado relacional:** las tres primeras formas normales (1FN, 2FN y 3FN) y cómo la normalización ayuda a reducir datos redundantes.
 
 ---
 
-## Projects & Collaborations
+## Proyectos y colaboraciones
 
-### Featured Projects
-
-- **Typefi** · [Live demo](https://typefi.vercel.app/) · [Source code](https://github.com/Texon999/typefi)<br>
-  Spanish typing practice with short reflections and a Three.js pixel-art sky that reacts as you type.<br>
-  `Next.js 16` · `React 19` · `TypeScript` · `Three.js` · `React Three Fiber`
-
-- **Cine Leonelda** · [Live demo](https://cinema-platform-7k5.pages.dev/inicio)  
-  Academic cinema platform for browsing films, selecting a screening, and trying temporary seat holds. This is a demo; it does not process payments or issue tickets.  
-  `React 18.3` · `TypeScript 5.6` · `Vite 5.4` · `Tailwind CSS 3.4` · `Fastify 5.12` · `PostgreSQL`
-
-- **Cocodisk Disco Bar** · [Live demo](https://cocodisk-design.pages.dev/)<br>
-  Authorized website prototype for Cocodisk Disco Bar, developed with the venue owners' permission to create a website for their business. This prototype documents the visual direction and work completed so far; the full proposal is still to be presented to the owners, and this is not a finished or approved final product. It includes venue information, local photography, interactive page elements, and a realistic 3D architectural tour.<br>
-  `React 19.1` · `TypeScript 5.8` · `Vite 6.3` · `Tailwind CSS 4.1` · `GSAP` · `Three.js 0.170.0`
-
-- **[BMO](https://github.com/Texon999/BMO)**  
-  Local voice assistant combining speech recognition, Ollama chat, Piper speech synthesis, and optional camera-based vision. Optional factual search uses the internet.  
-  `Python` · `Ollama` · `faster-whisper 1.0+` · `Piper TTS 1.2+` · `OpenCV 4.8+` · `ONNX Runtime 1.17+`
+### Proyectos destacados
 
 - **[Costa Azul Backend](https://github.com/Texon999/backend-costa-azul)**  
-  Hotel reservation API focused on backend services, authentication, input validation, and MySQL persistence.  
-  `Node.js` · `Express 5.2` · `MySQL2 3.19` · `Zod 4.3` · `JWT 9.0`
+  API de reservas de hotel enfocada en servicios backend, autenticación, validación de entradas y persistencia en MySQL.  
+  `Node.js` · `Express` · `MySQL` · `Zod` · `JWT`
 
-- **[Security Project](https://github.com/Texon999/trabajo-de-seguridad)**
-  Academic store API focused on authentication, authorization, and secure backend development. Includes JWT-based access control, MongoDB persistence, and automated tests.
-  `Java 17` · `Spring Boot 3.5.16` · `Spring Security 3.5.x` · `MongoDB` · `JJWT 0.12.6`
-### Collaborative Work
+- **[Security Project](https://github.com/Texon999/trabajo-de-seguridad)**  
+  API académica de una tienda enfocada en autenticación, autorización y desarrollo backend seguro. Incluye control de acceso con JWT, persistencia en MongoDB y pruebas automatizadas.  
+  `Java` · `Spring Boot` · `Spring Security` · `MongoDB` · `JJWT`
 
-- **Orderbreka Desktop** · [Landing page](https://orderbreka-landing-page.vercel.app/) · **Group project** — Restaurant point-of-sale desktop system. Its Customer Display presents a QR code for the customer to scan and pay through Wompi. The transaction stays pending, and the POS cannot continue as paid until Wompi confirms that the payment was received. This confirmation step prevents the sale from being completed based only on the customer's scan or an unverified response.
+- **Cine Leonelda** · [Demo en vivo](https://cinema-platform-7k5.pages.dev/inicio)  
+  Plataforma académica de cine para explorar películas, elegir una función y probar reservas temporales de asientos. Es una demo: no procesa pagos ni emite entradas.  
+  `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Fastify` · `PostgreSQL`
 
-- **[Radar](https://app.radar.agnostico.ai/login)** · **Group project** — Business battery diagnostic automation. The system collects submitted diagnostic data, tabulates the responses automatically, and calculates statistics to help companies review results without manually consolidating each submission. Sign-in may be required to access the application.
+- **Typefi** · [Demo en vivo](https://typefi.vercel.app/) · [Código fuente](https://github.com/Texon999/typefi)  
+  Práctica de mecanografía en español con reflexiones cortas y un cielo pixel-art en Three.js que reacciona mientras escribes.  
+  `Next.js` · `React` · `TypeScript` · `Three.js` · `React Three Fiber`
+
+### Otros proyectos
+
+- **[BMO](https://github.com/Texon999/BMO)**  
+  Asistente de voz local que combina reconocimiento de voz, chat con Ollama, síntesis de voz con Piper y visión opcional por cámara.  
+  `Python` · `Ollama` · `faster-whisper` · `Piper TTS` · `OpenCV`
+
+- **Cocodisk Disco Bar** · [Ver prototipo](https://cocodisk-design.pages.dev/)  
+  Prototipo de sitio web desarrollado con la autorización de los dueños del local para su negocio. Documenta la dirección visual y el trabajo realizado hasta ahora, y sigue en desarrollo.  
+  `React` · `TypeScript` · `Tailwind CSS` · `GSAP` · `Three.js`
+
+### Trabajo colaborativo
+
+- **Orderbreka Desktop** · [Página de presentación](https://orderbreka-landing-page.vercel.app/) · **Proyecto en grupo**  
+  Sistema de punto de venta de escritorio para restaurantes. Su pantalla para el cliente muestra un código QR que el cliente escanea para pagar a través de Wompi. La transacción queda pendiente y el punto de venta no puede continuar como pagada hasta que Wompi confirme que recibió el pago. Este paso de confirmación evita que la venta se complete solo por el escaneo del cliente o por una respuesta sin verificar.  
+  **Mi aporte:**
+  - Desarrollé todas las vistas de la aplicación de escritorio.
+  - Implementé la lógica de integración con Wompi y la seguridad del flujo de pago.
+  - Construí el módulo de caja y verifiqué que su lógica incluyera el arqueo.
+  - Conecté la pantalla del cliente con la aplicación: cuando el punto de venta genera el código QR, este también se muestra en una página aparte, vinculada mediante un código.
+
+- **[Radar](https://app.radar.agnostico.ai/login)** · **Proyecto en grupo**  
+  Automatización de baterías de diagnóstico empresarial. El sistema recopila los datos de diagnóstico enviados, tabula las respuestas automáticamente y calcula estadísticas para ayudar a las empresas a revisar los resultados sin consolidar manualmente cada envío. Puede ser necesario iniciar sesión para acceder a la aplicación.  
+  **Mi aporte:**
+  - Escribí las pruebas siguiendo el patrón Arrange-Act-Assert, con Jest.
+  - Usé Playwright para ejecutar las pruebas y ver cómo se comporta la aplicación.
+  - Trabajé con formato Scrum: recibía tareas como requisitos en GitHub (por ejemplo, modificar un endpoint o ajustar el frontend) y las iba cumpliendo. Eran tareas pequeñas, varias al día.
 
 ---
 
-## Authorship
+## Autoría
 
-The original code I create is protected by copyright. This profile does not grant an open-source license to reuse or redistribute it. Third-party libraries, models, brands, and media remain subject to their respective licenses.
+El código original que creo está protegido por derechos de autor. Este perfil no otorga una licencia de código abierto para reutilizar ni redistribuir su contenido. Las bibliotecas, modelos, marcas y medios de terceros siguen sujetos a sus respectivas licencias.
